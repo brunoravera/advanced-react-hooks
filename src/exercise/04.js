@@ -37,6 +37,10 @@ function SlooooowSibling() {
   return null
 }
 
+function Box() {
+  return null
+}
+
 function App() {
   const [messages, setMessages] = React.useState(allMessages.slice(0, 8))
   const addMessage = () =>
@@ -50,6 +54,7 @@ function App() {
 
   return (
     <div className="messaging-app">
+      <Box />
       <div style={{display: 'flex', justifyContent: 'space-between'}}>
         <button onClick={addMessage}>add message</button>
         <button onClick={removeMessage}>remove message</button>
