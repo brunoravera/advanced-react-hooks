@@ -1,6 +1,8 @@
 // useReducer: simple Counter
 // http://localhost:3000/isolated/exercise/01.js
 
+// NOTE: countReducer follows the classic (state, action) shape — action.type
+// dispatches the operation and action.step carries the increment amount.
 import * as React from 'react'
 
 const countReducer = (state, action) => {
